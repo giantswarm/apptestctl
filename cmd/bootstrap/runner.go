@@ -38,14 +38,14 @@ import (
 
 const (
 	// renovate: depName=app-operator
-	appOperatorVersion             = "7.5.4"
+	appOperatorVersion             = "7.7.1"
 	chartMuseumCatalogHelmIndexURL = "https://chartmuseum.github.io/charts"
 	chartMuseumCatalogName         = "apptestctl-chartmuseum"
 	chartMuseumCatalogStorageURL   = "http://chartmuseum:8080/"
 	chartMuseumName                = "chartmuseum"
 	chartMuseumVersion             = "3.9.3"
 	// renovate: depName=chart-operator
-	chartOperatorVersion          = "4.2.2"
+	chartOperatorVersion          = "4.2.3"
 	controlPlaneCatalogStorageURL = "https://giantswarm.github.io/control-plane-catalog/"
 	namespace                     = "giantswarm"
 )
