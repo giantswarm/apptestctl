@@ -12,6 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update the architect orb to `10.16.7`. nancy now scans only the packages that are built, and CI builds with Go `1.27.3`.
 - Update github.com/giantswarm/appcatalog to v1.1.1 (giantswarm/apptestctl#731)
 - Renovate now keeps the app-operator and chart-operator versions that `bootstrap` installs up to date from the control-plane-catalog.
+- Update architect to v10.20.0 (giantswarm/apptestctl#733)
 
 ### Security
 
